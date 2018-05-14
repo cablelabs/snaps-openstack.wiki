@@ -1,21 +1,7 @@
 © Copyright 2018 Aparna Systems
 
-The information contained in this manual is subject to change without notice.
-The only warranties for Aparna Systems products and services are set forth in
-the express warranty statements accompanying such products and services. Nothing
-herein should be construed as constituting an additional warranty. Aparna
-Systems shall not be liable for technical or editorial errors or omissions
-contained herein.
-
-Revision History
-
-| Revision | Date       | Revised By          | Description                                  |
-|----------|------------|---------------------|----------------------------------------------|
-| 0.8      | 2018/05/   | Ramana Vakkalagadda | Created separate OpenStack document for Wiki |
-| 0.9      | 2018/04/20 | Ramana Vakkalagadda |                                              |
-
-<br>SNAPS OpenStack on Aparna’s uCloud 4015 
-============================================
+SNAPS OpenStack on Aparna’s uCloud 4015
+=======================================
 
 Once the controller node and compute nodes are prepared as given in the SNAPS
 Boot on Aparna Wiki page, the next step is to install OpenStack using SNAPS
@@ -27,8 +13,8 @@ Some changes to the nodes are required as per the requirements of OpenStack
 networking, specifically SR-IOV and assignment of data, tenant and management
 network interfaces.
 
-4015 – Enable SR-IOV and setup data and management interfaces 
---------------------------------------------------------------
+4015 – Enable SR-IOV and setup data and management interfaces
+-------------------------------------------------------------
 
 Each of the nodes in the OpenStack configuration needs to have SR-IOV enabled to
 ensure that there are separate data, tenant and management networks.
@@ -109,6 +95,8 @@ netmask 255.255.255.0
 gateway 192.168.60.1
 
 Reboot the nodes. Interfaces look like this:
+
+root\@kickseed:\~\# ifconfig
 
 enp3s0f0 Link encap:Ethernet HWaddr e8:fd:90:00:00:a3
 
