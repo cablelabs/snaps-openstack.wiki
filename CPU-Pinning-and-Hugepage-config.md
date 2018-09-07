@@ -1,0 +1,1 @@
+Documenting CPU pinning and hugepage support in SNAPS OpenStack
