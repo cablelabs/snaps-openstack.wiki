@@ -8,7 +8,7 @@
 7. For Hugepages, expand Guest Memory Backing in Available Metadata
 8. Add 'Size of Memory Pages' to Existing Metadata and in hw:mem_page_size type 'large' 
 
-!/cablelabs/snaps-openstack/issues/197#issue-358066884
+!(/issues/197#issue-358066884)
 
 ### If the VM is already created
 1. On the Admin project, navigate to Admin/Compute/Instances and create a Snapshot of the VM
