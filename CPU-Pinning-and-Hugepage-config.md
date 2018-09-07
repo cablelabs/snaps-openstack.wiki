@@ -1,6 +1,6 @@
-# CPU pinning and hugepage support in SNAPS OpenStack
+## CPU pinning and hugepage support in SNAPS OpenStack
 
-Pinned CPUs and Hugepage support are added to a virtual machine via a flavor.
+### Pinned CPUs and Hugepage support are added to a virtual machine via a flavor
 1. In Horizon on the Admin project, navigate to Admin/Compute/Flavors and click Create Flavor
 2. Create Flavor as normal
 3. Once created, pull down the menu on the Modify button and click Update Metadata
@@ -10,7 +10,7 @@ Pinned CPUs and Hugepage support are added to a virtual machine via a flavor.
 7. For Hugepages, expand Guest Memory Backing in Available Metadata
 8. Add 'Size of Memory Pages' to Existing Metadata and in hw:mem_page_size type 'large' 
 
-If the VM is already created:
+### If the VM is already created
 1. On the Admin project, navigate to Admin/Compute/Instances and create a Snapshot of the VM
 2. Edit the Flavor metadata as above
 3. Delete the old VM and launch a fresh instance of the VM from the Snapshot
