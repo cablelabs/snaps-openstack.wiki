@@ -9,6 +9,7 @@
 8. Add 'Size of Memory Pages' to Existing Metadata and in hw:mem_page_size type 'large' 
 
 ![Click Here](https://github.com/cablelabs/snaps-openstack/issues/197#issue-358066884)
+![Click Here](https://i.imgur.com/36NJtMQ.jpg)
 
 ### If the VM is already created
 1. On the Admin project, navigate to Admin/Compute/Instances and create a Snapshot of the VM
