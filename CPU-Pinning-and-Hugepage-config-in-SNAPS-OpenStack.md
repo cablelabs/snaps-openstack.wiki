@@ -8,7 +8,7 @@
 7. For Hugepages, expand Guest Memory Backing in Available Metadata
 8. Add 'Size of Memory Pages' to Existing Metadata and in hw:mem_page_size type 'large' 
 
-![flavordata](https://user-images.githubusercontent.com/37227347/45221709-8195eb00-b26f-11e8-9046-29320e4952b5.jpg)
+![flavordata](![flavordata](https://user-images.githubusercontent.com/37227347/45246457-9cdc1700-b2be-11e8-83cf-a12ed04f42b5.jpg)
 
 ### If the VM is already created
 1. On the Admin project, navigate to Admin/Compute/Instances and create a Snapshot of the VM
