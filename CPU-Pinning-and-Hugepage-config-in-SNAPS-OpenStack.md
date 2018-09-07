@@ -1,4 +1,4 @@
-### Pinned CPUs and Hugepage support are added to a virtual machine via a flavor
+### Pinned CPUs and Hugepage are added to a Virtual Machine via a flavor
 1. In Horizon on the Admin project, navigate to Admin/Compute/Flavors and click Create Flavor
 2. Create Flavor as normal
 3. Once created, pull down the menu on the Modify button and click Update Metadata
