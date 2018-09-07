@@ -10,7 +10,7 @@
 
 ![[Click for Example|https://github.com/cablelabs/snaps-openstack/issues/197#issue-358066884]]
 
-## If the VM is already created
+### If the VM is already created
 1. On the Admin project, navigate to Admin/Compute/Instances and create a Snapshot of the VM
 2. Edit the Flavor metadata as above
 3. Delete the old VM and launch a fresh instance of the VM from the Snapshot
