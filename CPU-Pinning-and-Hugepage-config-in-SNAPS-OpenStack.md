@@ -1,4 +1,17 @@
 ### Pinned CPUs and Hugepages are added to a Virtual Machine via a flavor
+
+#### Create flavor via CLI
+`
+source /etc/kolla/admin-openrc.sh
+openstack image list
+openstack flavor create --id<*_image_uuid_*> --ram 2048 -vcpus 16 -disk 10 *_mytestflavor_*
+openstack flavor list
+openstack flavor set <*_flavor_uuid_*> --property hw:cpu_policy=dedicated --property hw:cpu_thread_policy=isolate --property hw:mem_page_size=large
+openstack flavor show <*_flavor_uuid_*> 
+`
+
+
+#### Create flavor via Horizon
 1. In Horizon on the Admin project, navigate to Admin/Compute/Flavors and click Create Flavor
 2. Create Flavor as normal
 3. Once created, pull down the menu on the Modify button and click Update Metadata
