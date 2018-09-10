@@ -10,7 +10,7 @@ openstack flavor set flavor-uuid --property hw:cpu_policy=dedicated --property h
 openstack flavor show flavor_uuid
 ```
 
-* Get your admin credentials
+* Source admin credentials
 * List the available images
 * Create a flavor based on *_image-uuid_* with 2 Gig of RAM, 16 vcpus and 10 Gig of disk space and named *_flavor-name_*
 * List flavors and make sure your flavor is there
