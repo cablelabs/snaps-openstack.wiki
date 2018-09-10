@@ -28,9 +28,11 @@ openstack flavor show flavor_uuid
 7. For Hugepages, expand Guest Memory Backing in Available Metadata
 8. Add 'Size of Memory Pages' to Existing Metadata and in hw:mem_page_size type 'large' 
 
+### Adding flavor metadata in Horizon
+ 
 ![flavordata](https://user-images.githubusercontent.com/37227347/45246457-9cdc1700-b2be-11e8-83cf-a12ed04f42b5.jpg)
 
 ### If the VM is already created
 1. On the Admin project, navigate to Admin/Compute/Instances and create a Snapshot of the VM
-2. Edit the Flavor metadata as above
-3. Delete the old VM and launch a fresh instance of the VM from the Snapshot
+2. Edit Flavor metadata as above, either via Horizon or CLI
+3. Delete current VM and launch a fresh instance of the VM from the Snapshot
