@@ -4,10 +4,10 @@
 ```
 source /etc/kolla/admin-openrc.sh
 openstack image list
-openstack flavor create --id<*_image_uuid_*> --ram 2048 -vcpus 16 -disk 10 *_mytestflavor_*
+openstack flavor create --id image-uuid --ram 2048 -vcpus 16 -disk 10 flavor-name
 openstack flavor list
-openstack flavor set <*_flavor_uuid_*> --property hw:cpu_policy=dedicated --property hw:cpu_thread_policy=isolate --property hw:mem_page_size=large
-openstack flavor show <*_flavor_uuid_*> 
+openstack flavor set flavor-uuid --property hw:cpu_policy=dedicated --property hw:cpu_thread_policy=isolate --property hw:mem_page_size=large
+openstack flavor show flavor_uuid
 ```
 
 
