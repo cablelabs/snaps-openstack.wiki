@@ -36,3 +36,6 @@ openstack flavor show flavor_uuid
 1. On the Admin project, navigate to Admin/Compute/Instances and create a Snapshot of the VM
 2. Edit Flavor metadata as above, either via Horizon or CLI
 3. Delete current VM and launch a fresh instance of the VM from the Snapshot
+
+Reference:
+!(https://docs.openstack.org/python-openstackclient/latest/cli/command-objects/flavor.html)
